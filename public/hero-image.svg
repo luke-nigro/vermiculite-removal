@@ -1,0 +1,86 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8F4FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D0E8FF;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="houseGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5F5F5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E8E8E8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sky background -->
+  <rect width="800" height="600" fill="url(#skyGradient)"/>
+  
+  <!-- Ground -->
+  <ellipse cx="400" cy="550" rx="350" ry="80" fill="#A8D5A8" opacity="0.6"/>
+  
+  <!-- House -->
+  <g transform="translate(250, 200)">
+    <!-- Roof -->
+    <polygon points="0,100 150,0 300,100" fill="#D0723A"/>
+    <polygon points="0,100 150,0 300,100" stroke="#8B4513" stroke-width="2" fill="none"/>
+    
+    <!-- House body -->
+    <rect x="0" y="100" width="300" height="200" fill="url(#houseGradient)" stroke="#999" stroke-width="2"/>
+    
+    <!-- Door -->
+    <rect x="120" y="220" width="60" height="80" fill="#8B6F47" stroke="#654321" stroke-width="1.5"/>
+    <circle cx="175" cy="260" r="3" fill="#FFD700"/>
+    
+    <!-- Main window left -->
+    <rect x="30" y="130" width="50" height="50" fill="#87CEEB" stroke="#4A90E2" stroke-width="2"/>
+    <line x1="55" y1="130" x2="55" y2="180" stroke="#4A90E2" stroke-width="1"/>
+    <line x1="30" y1="155" x2="80" y2="155" stroke="#4A90E2" stroke-width="1"/>
+    
+    <!-- Main window right -->
+    <rect x="220" y="130" width="50" height="50" fill="#87CEEB" stroke="#4A90E2" stroke-width="2"/>
+    <line x1="245" y1="130" x2="245" y2="180" stroke="#4A90E2" stroke-width="1"/>
+    <line x1="220" y1="155" x2="270" y2="155" stroke="#4A90E2" stroke-width="1"/>
+    
+    <!-- Upper windows -->
+    <rect x="60" y="160" width="35" height="35" fill="#87CEEB" stroke="#4A90E2" stroke-width="1.5"/>
+    <line x1="77.5" y1="160" x2="77.5" y2="195" stroke="#4A90E2" stroke-width="0.5"/>
+    <line x1="60" y1="177.5" x2="95" y2="177.5" stroke="#4A90E2" stroke-width="0.5"/>
+    
+    <rect x="205" y="160" width="35" height="35" fill="#87CEEB" stroke="#4A90E2" stroke-width="1.5"/>
+    <line x1="222.5" y1="160" x2="222.5" y2="195" stroke="#4A90E2" stroke-width="0.5"/>
+    <line x1="205" y1="177.5" x2="240" y2="177.5" stroke="#4A90E2" stroke-width="0.5"/>
+  </g>
+  
+  <!-- Checkmark badge -->
+  <g transform="translate(650, 80)">
+    <circle cx="0" cy="0" r="50" fill="#F9951F" opacity="0.9"/>
+    <path d="M -15 0 L -5 10 L 15 -10" stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="0" y="70" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#F9951F">CERTIFIED</text>
+  </g>
+  
+  <!-- Tools/equipment on ground -->
+  <g transform="translate(100, 480)">
+    <!-- Hard hat -->
+    <ellipse cx="0" cy="-5" rx="15" ry="18" fill="#F9951F"/>
+    <ellipse cx="0" cy="-10" rx="12" ry="4" fill="#D4710F"/>
+    
+    <!-- Clipboard -->
+    <rect x="30" y="-15" width="20" height="30" fill="#8B6F47" stroke="#654321" stroke-width="1"/>
+    <rect x="32" y="-12" width="16" height="24" fill="#F5F5F5" stroke="#999" stroke-width="0.5"/>
+    <line x1="34" y1="-8" x2="46" y2="-8" stroke="#999" stroke-width="0.5"/>
+    <line x1="34" y1="-3" x2="46" y2="-3" stroke="#999" stroke-width="0.5"/>
+    <line x1="34" y1="2" x2="46" y2="2" stroke="#999" stroke-width="0.5"/>
+  </g>
+  
+  <!-- Verification checkmarks on left -->
+  <g transform="translate(80, 350)">
+    <circle cx="0" cy="0" r="25" fill="white" stroke="#5B9FD8" stroke-width="2"/>
+    <path d="M -8 0 L -2 6 L 8 -6" stroke="#5B9FD8" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="0" y="50" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333" font-weight="bold">Licensed</text>
+  </g>
+  
+  <g transform="translate(80, 450)">
+    <circle cx="0" cy="0" r="25" fill="white" stroke="#5B9FD8" stroke-width="2"/>
+    <path d="M -8 0 L -2 6 L 8 -6" stroke="#5B9FD8" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="0" y="50" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#333" font-weight="bold">Insured</text>
+  </g>
+</svg>
